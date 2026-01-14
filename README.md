@@ -1,2 +1,12 @@
-# -Simple Python Calculator-
-# Basic HTML Personal Page  这是一个简单的个人网页，使用HTML和CSS构建。  ## 如何查看 在浏览器中打开 `index.html` 文件。  ## 内容 联系方式QQ：2425450644
+# Simple Python Calculator
+
+这是一个简单的命令行计算器，支持加减乘除操作。
+
+## 如何运行
+1. 安装Python（如果未安装）。
+2. 运行 `python calculator.py`。
+3. 按照提示输入数字和操作符。
+
+## 示例
+输入: 5 + 3  
+输出: 8
